@@ -156,6 +156,17 @@
         7,
         0
       ]
+    },
+    {
+      "download": "https://cdn.jsdelivr.net/gh/lyrecoul/penmods-ota@v2.7.1/update_v2.7.1.zip",
+      "md5": "9db7408666cb539ad63c81c9ed428729",
+      "note": "2.7.1：修复纯音频拖动进度崩溃与歌词时间轴、内嵌播放器加载失败后的恢复；修复更新启动入口检测与 OCR 组件完整性判断；公式服务统一由应用管理生命周期。播放器修复需同时更新播放器组件至 1.0.4。",
+      "size": 5655743,
+      "version": [
+        2,
+        7,
+        1
+      ]
     }
   ],
   "components": [
@@ -179,6 +190,24 @@
             2,
             7,
             0
+          ]
+        },
+        {
+          "arch": "aarch64",
+          "channel": "dev",
+          "download": "https://cdn.jsdelivr.net/gh/lyrecoul/penmods-ota@v2.7.1/core_v2.7.1.zip",
+          "health_protocol": 1,
+          "id": "core",
+          "md5": "b65d5addfcb5fb0b466742dd750b6180",
+          "model": "YDP02X",
+          "note": "2.7.1：修复纯音频拖动进度崩溃与歌词时间轴、内嵌播放器加载失败后的恢复；修复更新启动入口检测与 OCR 组件完整性判断；公式服务统一由应用管理生命周期。播放器修复需同时更新播放器组件至 1.0.4。",
+          "sha256": "ff229d39f09c73d87b862fcf59fa397d482d440b619b1bcf528fb679e06ea756",
+          "size": 5217135,
+          "unpacked_size": 11563176,
+          "version": [
+            2,
+            7,
+            1
           ]
         }
       ]
@@ -207,6 +236,28 @@
             1,
             0,
             3
+          ]
+        },
+        {
+          "arch": "aarch64",
+          "channel": "dev",
+          "download": "https://github.com/Lyrecoul/PenMods/releases/download/V2.7.1/ffmpegplayer-plugin.zip",
+          "id": "player",
+          "model": "YDP02X",
+          "note": "2.7.1：修复纯音频拖动进度崩溃与歌词时间轴、内嵌播放器加载失败后的恢复；修复更新启动入口检测与 OCR 组件完整性判断；公式服务统一由应用管理生命周期。播放器修复需同时更新播放器组件至 1.0.4。",
+          "requires": {
+            "core": {
+              "max_exclusive": "3.0.0",
+              "min": "2.7.1"
+            }
+          },
+          "sha256": "3d07fc7f94e660f0230e52ac5267b2b0b44d2b6db526cfe4a4e331b9a13b5871",
+          "size": 5807914,
+          "unpacked_size": 12613043,
+          "version": [
+            1,
+            0,
+            4
           ]
         }
       ]
