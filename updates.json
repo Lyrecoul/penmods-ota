@@ -167,6 +167,19 @@
         7,
         1
       ]
+    },
+    {
+      "bootstrap": true,
+      "download": "https://cdn.jsdelivr.net/gh/lyrecoul/penmods-ota@v2.7.3/update_v2.7.3.zip",
+      "md5": "31c3b642bdc3c510f875a9aaf038e6c0",
+      "note": "2.7.3：修复更新启动器冷启动故障；2.7.0/2.7.1 用户必须手动执行本版完整迁移包以更新 helper 和启动入口，仅更新 core 无法修复。教程见 V2.7.3 发布页。新增聊天自动标题、历史管理与循环朗读，播放器请同时更新至 1.0.5。",
+      "sha256": "5965e4b705fb04102993660b56dfc18ea9cec04de678b267c72db95f7559ada8",
+      "size": 5693376,
+      "version": [
+        2,
+        7,
+        3
+      ]
     }
   ],
   "components": [
@@ -195,19 +208,19 @@
         {
           "arch": "aarch64",
           "channel": "dev",
-          "download": "https://cdn.jsdelivr.net/gh/lyrecoul/penmods-ota@v2.7.1/core_v2.7.1.zip",
+          "download": "https://cdn.jsdelivr.net/gh/lyrecoul/penmods-ota@v2.7.3/core_v2.7.3.zip",
           "health_protocol": 1,
           "id": "core",
-          "md5": "b65d5addfcb5fb0b466742dd750b6180",
+          "md5": "4850fd98bccc5c3bf2a1a93d560b6f96",
           "model": "YDP02X",
-          "note": "2.7.1：修复纯音频拖动进度崩溃与歌词时间轴、内嵌播放器加载失败后的恢复；修复更新启动入口检测与 OCR 组件完整性判断；公式服务统一由应用管理生命周期。播放器修复需同时更新播放器组件至 1.0.4。",
-          "sha256": "ff229d39f09c73d87b862fcf59fa397d482d440b619b1bcf528fb679e06ea756",
-          "size": 5217135,
-          "unpacked_size": 11563176,
+          "note": "2.7.3：修复更新启动器冷启动故障；2.7.0/2.7.1 用户必须手动执行本版完整迁移包以更新 helper 和启动入口，仅更新 core 无法修复。教程见 V2.7.3 发布页。新增聊天自动标题、历史管理与循环朗读，播放器请同时更新至 1.0.5。",
+          "sha256": "09098b8b5777df1edca92c78d7ccc68eb93142841b46e5211e12516f30b0faa0",
+          "size": 5250578,
+          "unpacked_size": 11657456,
           "version": [
             2,
             7,
-            1
+            3
           ]
         }
       ]
@@ -241,23 +254,23 @@
         {
           "arch": "aarch64",
           "channel": "dev",
-          "download": "https://github.com/Lyrecoul/PenMods/releases/download/V2.7.1/ffmpegplayer-plugin.zip",
+          "download": "https://github.com/Lyrecoul/PenMods/releases/download/V2.7.3/ffmpegplayer-plugin.zip",
           "id": "player",
           "model": "YDP02X",
-          "note": "2.7.1：修复纯音频拖动进度崩溃与歌词时间轴、内嵌播放器加载失败后的恢复；修复更新启动入口检测与 OCR 组件完整性判断；公式服务统一由应用管理生命周期。播放器修复需同时更新播放器组件至 1.0.4。",
+          "note": "2.7.3：修复更新启动器冷启动故障；2.7.0/2.7.1 用户必须手动执行本版完整迁移包以更新 helper 和启动入口，仅更新 core 无法修复。教程见 V2.7.3 发布页。新增聊天自动标题、历史管理与循环朗读，播放器请同时更新至 1.0.5。",
           "requires": {
             "core": {
               "max_exclusive": "3.0.0",
-              "min": "2.7.1"
+              "min": "2.7.3"
             }
           },
-          "sha256": "3d07fc7f94e660f0230e52ac5267b2b0b44d2b6db526cfe4a4e331b9a13b5871",
-          "size": 5807914,
-          "unpacked_size": 12613043,
+          "sha256": "567ebf6ab4f94a1f64966bcf3e03ab9e5e1c49dcba43ab52fb0a1f12d0902a12",
+          "size": 5852127,
+          "unpacked_size": 12703539,
           "version": [
             1,
             0,
-            4
+            5
           ]
         }
       ]

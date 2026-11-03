@@ -22,6 +22,24 @@
             7,
             0
           ]
+        },
+        {
+          "arch": "aarch64",
+          "channel": "dev",
+          "download": "https://cdn.jsdelivr.net/gh/lyrecoul/penmods-ota@v2.7.3/core_v2.7.3.zip",
+          "health_protocol": 1,
+          "id": "core",
+          "md5": "4850fd98bccc5c3bf2a1a93d560b6f96",
+          "model": "YDP02X",
+          "note": "2.7.3：修复更新启动器冷启动故障；2.7.0/2.7.1 用户必须手动执行本版完整迁移包以更新 helper 和启动入口，仅更新 core 无法修复。教程见 V2.7.3 发布页。新增聊天自动标题、历史管理与循环朗读，播放器请同时更新至 1.0.5。",
+          "sha256": "09098b8b5777df1edca92c78d7ccc68eb93142841b46e5211e12516f30b0faa0",
+          "size": 5250578,
+          "unpacked_size": 11657456,
+          "version": [
+            2,
+            7,
+            3
+          ]
         }
       ]
     },
@@ -49,6 +67,28 @@
             1,
             0,
             3
+          ]
+        },
+        {
+          "arch": "aarch64",
+          "channel": "dev",
+          "download": "https://github.com/Lyrecoul/PenMods/releases/download/V2.7.3/ffmpegplayer-plugin.zip",
+          "id": "player",
+          "model": "YDP02X",
+          "note": "2.7.3：修复更新启动器冷启动故障；2.7.0/2.7.1 用户必须手动执行本版完整迁移包以更新 helper 和启动入口，仅更新 core 无法修复。教程见 V2.7.3 发布页。新增聊天自动标题、历史管理与循环朗读，播放器请同时更新至 1.0.5。",
+          "requires": {
+            "core": {
+              "max_exclusive": "3.0.0",
+              "min": "2.7.3"
+            }
+          },
+          "sha256": "567ebf6ab4f94a1f64966bcf3e03ab9e5e1c49dcba43ab52fb0a1f12d0902a12",
+          "size": 5852127,
+          "unpacked_size": 12703539,
+          "version": [
+            1,
+            0,
+            5
           ]
         }
       ]
