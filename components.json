@@ -40,6 +40,20 @@
             7,
             3
           ]
+        },
+        {
+          "arch": "aarch64",
+          "channel": "dev",
+          "download": "https://cdn.jsdelivr.net/gh/lyrecoul/penmods-ota@v2.7.4/core_v2.7.4.zip",
+          "health_protocol": 1,
+          "id": "core",
+          "md5": "dbd54510c0fbba6de598f4c69f57ce14",
+          "model": "YDP02X",
+          "note": "2.7.4：AI 助手保留草稿和附件，新增持久化厂商搜索开关，修复工具卡片位置及旧历史恢复；新增蓝牙耳机电量显示与 HFP 上报，修复空格键高亮、熄屏循环朗读和音乐定时关机。2.7.0/2.7.1 用户仍须执行完整迁移包修复启动器。",
+          "sha256": "867838f0a124ac7a8089bb315e0ba67429c4545dcaf25f0498454ae0b4e37470",
+          "size": 5303097,
+          "unpacked_size": 11819368,
+          "version": [2, 7, 4]
         }
       ]
     },
