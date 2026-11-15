@@ -54,6 +54,20 @@
           "size": 5303097,
           "unpacked_size": 11819368,
           "version": [2, 7, 4]
+        },
+        {
+          "arch": "aarch64",
+          "channel": "dev",
+          "download": "https://cdn.jsdelivr.net/gh/lyrecoul/penmods-ota@v2.7.5/core_v2.7.5.zip",
+          "health_protocol": 1,
+          "id": "core",
+          "md5": "ab8bd96d390fe95f1a67efc85da03c8c",
+          "model": "YDP02X",
+          "note": "2.7.5：新增连续扫描、可配置图像区域与拼接；文件管理支持受保护的系统目录浏览及删除确认，插件管理可单独加锁；新增独立流式 AI 纯翻译及原生回退；修复扫描打断音乐、熄屏后反复唤醒和唤醒事件不完整。2.7.0/2.7.1 用户仍须执行完整迁移包修复启动器。",
+          "sha256": "f5b17a31ca7724f0035795f888a621e94cf53af804d2013c8d575485ae60e1ff",
+          "size": 5334820,
+          "unpacked_size": 11892896,
+          "version": [2, 7, 5]
         }
       ]
     },
