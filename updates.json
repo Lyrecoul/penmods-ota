@@ -188,7 +188,11 @@
       "note": "2.7.4：AI 助手保留草稿和附件，新增持久化厂商搜索开关，修复工具卡片位置及旧历史恢复；新增蓝牙耳机电量显示与 HFP 上报，修复空格键高亮、熄屏循环朗读和音乐定时关机。2.7.0/2.7.1 用户仍须执行完整迁移包修复启动器。",
       "sha256": "2c0dd9a507c4761cab2b1fcec80f80b4d4820473ea19587a9fd50bc164272e60",
       "size": 5742583,
-      "version": [2, 7, 4]
+      "version": [
+        2,
+        7,
+        4
+      ]
     },
     {
       "bootstrap": true,
@@ -197,7 +201,24 @@
       "note": "2.7.5：新增连续扫描、可配置图像区域与拼接；文件管理支持受保护的系统目录浏览及删除确认，插件管理可单独加锁；新增独立流式 AI 纯翻译及原生回退；修复扫描打断音乐、熄屏后反复唤醒和唤醒事件不完整。2.7.0/2.7.1 用户仍须执行完整迁移包修复启动器。",
       "sha256": "22461b9af215f8872aa804a77aa4914ea18fafb7efa7d664786eaca5a0dd16b0",
       "size": 5773341,
-      "version": [2, 7, 5]
+      "version": [
+        2,
+        7,
+        5
+      ]
+    },
+    {
+      "bootstrap": true,
+      "download": "https://cdn.jsdelivr.net/gh/lyrecoul/penmods-ota@v2.7.6/update_v2.7.6.zip",
+      "md5": "6e66151bf6cbf71c19cc6b56a0010fab",
+      "note": "2.7.6：新增 DeepSeek 原生接口适配、PDF 附件、AI 追问与可选语音识别；连续扫描支持 10 帧和重拍，修复会话丢失、草稿与附件问题；新增开机静音，修复退出视频卡顿，优化软件更新界面。请同时更新播放器和 MathJax。2.7.0/2.7.1 用户仍须执行完整迁移包。",
+      "sha256": "b68b44da627a1061f3a85295482a4fcf64685857c2d5649267993db1183422e2",
+      "size": 5856464,
+      "version": [
+        2,
+        7,
+        6
+      ]
     }
   ],
   "components": [
@@ -253,7 +274,11 @@
           "sha256": "867838f0a124ac7a8089bb315e0ba67429c4545dcaf25f0498454ae0b4e37470",
           "size": 5303097,
           "unpacked_size": 11819368,
-          "version": [2, 7, 4]
+          "version": [
+            2,
+            7,
+            4
+          ]
         },
         {
           "arch": "aarch64",
@@ -267,7 +292,29 @@
           "sha256": "f5b17a31ca7724f0035795f888a621e94cf53af804d2013c8d575485ae60e1ff",
           "size": 5334820,
           "unpacked_size": 11892896,
-          "version": [2, 7, 5]
+          "version": [
+            2,
+            7,
+            5
+          ]
+        },
+        {
+          "arch": "aarch64",
+          "channel": "dev",
+          "download": "https://cdn.jsdelivr.net/gh/lyrecoul/penmods-ota@v2.7.6/core_v2.7.6.zip",
+          "health_protocol": 1,
+          "id": "core",
+          "md5": "41af227fb5e436166f3b34599ac06f30",
+          "model": "YDP02X",
+          "note": "2.7.6：新增 DeepSeek 原生接口适配、PDF 附件、AI 追问与可选语音识别；连续扫描支持 10 帧和重拍，修复会话丢失、草稿与附件问题；新增开机静音，修复退出视频卡顿，优化软件更新界面。请同时更新播放器和 MathJax。2.7.0/2.7.1 用户仍须执行完整迁移包。",
+          "sha256": "9a235e522a18bb016f5e18b8fd9e790cdbe6a20d69043753957b3adf2c388e3e",
+          "size": 5418760,
+          "unpacked_size": 12103576,
+          "version": [
+            2,
+            7,
+            6
+          ]
         }
       ]
     },
@@ -318,6 +365,28 @@
             0,
             5
           ]
+        },
+        {
+          "arch": "aarch64",
+          "channel": "dev",
+          "download": "https://github.com/Lyrecoul/PenMods/releases/download/V2.7.6/ffmpegplayer-plugin.zip",
+          "id": "player",
+          "model": "YDP02X",
+          "note": "播放器 1.0.6：改善停止播放、切换媒体和退出页面卡顿，修复快速切换媒体稳定性和字幕对齐。",
+          "requires": {
+            "core": {
+              "max_exclusive": "3.0.0",
+              "min": "2.7.6"
+            }
+          },
+          "sha256": "19a5451b730c75815abc0084fd9aa3f48b4eae65cc12f824a28fe588d9ed7fe8",
+          "size": 5872512,
+          "unpacked_size": 12770195,
+          "version": [
+            1,
+            0,
+            6
+          ]
         }
       ]
     },
@@ -345,6 +414,28 @@
             1,
             0,
             0
+          ]
+        },
+        {
+          "arch": "aarch64",
+          "channel": "dev",
+          "download": "https://github.com/Lyrecoul/PenMods/releases/download/V2.7.6/mathjax-server.zip",
+          "id": "mathjax",
+          "model": "YDP02X",
+          "note": "MathJax：新增 3 路并行渲染与结果缓存，改善多公式渲染效率，继续使用设备系统中文字体。",
+          "requires": {
+            "core": {
+              "max_exclusive": "3.0.0",
+              "min": "2.7.6"
+            }
+          },
+          "sha256": "30725f5aef72915381be437b5769248019063c1091bae4b54b98fd0edf5cf3cb",
+          "size": 33548012,
+          "unpacked_size": 102312236,
+          "version": [
+            1,
+            0,
+            1
           ]
         }
       ]
