@@ -94,6 +94,25 @@
             7,
             6
           ]
+        },
+        {
+          "arch": "aarch64",
+          "build": 1,
+          "channel": "dev",
+          "download": "https://cdn.jsdelivr.net/gh/lyrecoul/penmods-ota@v2.7.7/core_v2.7.7.zip",
+          "health_protocol": 1,
+          "id": "core",
+          "md5": "60aa4ea368ca78720a45086c29162d0d",
+          "model": "YDP02X",
+          "note": "2.7.7（build 1）：新增独立递增构建号，后续同版本修订也可提示更新；贯通下载、暂存、待重启、启动确认与失败回滚，兼容旧清单和正常工作的旧启动器。包含 2.7.6-r1 的 AI 助手及拍照扫描资源修复。播放器、MathJax、PP-OCRv5 沿用已有组件；2.7.0/2.7.1 用户仍须手动执行完整迁移包。",
+          "sha256": "7154e73ea2157b4738b7cfc5d65febb224e508cfb966cfb3834b9237f019b27f",
+          "size": 5463527,
+          "unpacked_size": 12158032,
+          "version": [
+            2,
+            7,
+            7
+          ]
         }
       ]
     },
