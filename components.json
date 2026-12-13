@@ -113,6 +113,25 @@
             7,
             7
           ]
+        },
+        {
+          "arch": "aarch64",
+          "build": 2,
+          "channel": "dev",
+          "download": "https://cdn.jsdelivr.net/gh/lyrecoul/penmods-ota@v2.7.8/core_v2.7.8.zip",
+          "health_protocol": 1,
+          "id": "core",
+          "md5": "247a588ca03899a38bf4040754ef8b27",
+          "model": "YDP02X",
+          "note": "2.7.8（build 2）：改进 AI 会话、快捷面板和用量统计，支持仅发送图片；修复蓝牙重连、HFP 电量、低电流充电识别和语音后续播；查词历史支持多选隐藏，完善插件锁和壁纸显示。",
+          "sha256": "060625e410088e43c4a0747b61b40d67751d4155b6cff5334373d5f4f4be0a3b",
+          "size": 5711236,
+          "unpacked_size": 12741296,
+          "version": [
+            2,
+            7,
+            8
+          ]
         }
       ]
     },
