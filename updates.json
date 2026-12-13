@@ -247,6 +247,20 @@
         7,
         8
       ]
+    },
+    {
+      "bootstrap": true,
+      "build": 3,
+      "download": "https://cdn.jsdelivr.net/gh/lyrecoul/penmods-ota@v2.7.8-r1/update_v2.7.8-r1.zip",
+      "md5": "60d8048967e4769d46b8509cf4f65c65",
+      "note": "2.7.8（build 3）：关闭 Shell 工具后，已启用的联网搜索仍可用；快捷面板改称「Shell 工具」。",
+      "sha256": "eac408bc94e9f2e05baaeea11da01c95ae5b61b0e1eecb76bcffaf1317d0433a",
+      "size": 6144773,
+      "version": [
+        2,
+        7,
+        8
+      ]
     }
   ],
   "components": [
@@ -376,6 +390,25 @@
           "sha256": "060625e410088e43c4a0747b61b40d67751d4155b6cff5334373d5f4f4be0a3b",
           "size": 5711236,
           "unpacked_size": 12741296,
+          "version": [
+            2,
+            7,
+            8
+          ]
+        },
+        {
+          "arch": "aarch64",
+          "build": 3,
+          "channel": "dev",
+          "download": "https://cdn.jsdelivr.net/gh/lyrecoul/penmods-ota@v2.7.8-r1/core_v2.7.8-r1.zip",
+          "health_protocol": 1,
+          "id": "core",
+          "md5": "ed0bc1eecdee97e2309d93f72767588c",
+          "model": "YDP02X",
+          "note": "2.7.8（build 3）：关闭 Shell 工具后，已启用的联网搜索仍可用；快捷面板改称「Shell 工具」。",
+          "sha256": "805870b91e05a517b4e6376f1775e6b0006fe4b0443f1f99aa1d64f661b10ef2",
+          "size": 5706702,
+          "unpacked_size": 12739864,
           "version": [
             2,
             7,
