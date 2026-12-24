@@ -261,6 +261,20 @@
         7,
         8
       ]
+    },
+    {
+      "bootstrap": true,
+      "build": 4,
+      "download": "https://cdn.jsdelivr.net/gh/lyrecoul/penmods-ota@v2.8.0-beta.1/update_v2.8.0-beta.1.zip",
+      "md5": "7e33c834dcaaade5b495ff12cf7094e9",
+      "note": "【测试版】2.8.0-beta.1（build 4）：内嵌视频播放器支持后台纯音频播放与目录播放模式（需同步更新播放器至 1.0.7）；新增内置使用指南、查词按需 DeepSeek OCR 与历史记录密码锁；软件更新页、输入法拼音栏与 AI 助手菜单全面改版，并加速开机与公式预热。本版为测试版，包含较多新功能与底层重构，升级前请知悉。",
+      "sha256": "ebd9b88f5daf5821bc96951bbf8a46bb549616197fdd6408a216428588f3da40",
+      "size": 6364880,
+      "version": [
+        2,
+        8,
+        0
+      ]
     }
   ],
   "components": [
@@ -414,6 +428,25 @@
             7,
             8
           ]
+        },
+        {
+          "arch": "aarch64",
+          "build": 4,
+          "channel": "dev",
+          "download": "https://cdn.jsdelivr.net/gh/lyrecoul/penmods-ota@v2.8.0-beta.1/core_v2.8.0-beta.1.zip",
+          "health_protocol": 1,
+          "id": "core",
+          "md5": "a80017f1eced86683271228cb45bc323",
+          "model": "YDP02X",
+          "note": "【测试版】2.8.0-beta.1（build 4）：内嵌视频播放器支持后台纯音频播放与目录播放模式（需同步更新播放器至 1.0.7）；新增内置使用指南、查词按需 DeepSeek OCR 与历史记录密码锁；软件更新页、输入法拼音栏与 AI 助手菜单全面改版，并加速开机与公式预热。本版为测试版，包含较多新功能与底层重构，升级前请知悉。",
+          "sha256": "d6fc691240877f8b2f1832630d61968229812a7d0fda10da35381f7fa10fe4c9",
+          "size": 5920355,
+          "unpacked_size": 13373224,
+          "version": [
+            2,
+            8,
+            0
+          ]
         }
       ]
     },
@@ -485,6 +518,29 @@
             1,
             0,
             6
+          ]
+        },
+        {
+          "arch": "aarch64",
+          "build": 1,
+          "channel": "dev",
+          "download": "https://github.com/Lyrecoul/PenMods/releases/download/V2.8.0-beta.1/ffmpegplayer-plugin.zip",
+          "id": "player",
+          "model": "YDP02X",
+          "note": "【测试版】播放器 1.0.7：支持视频后台纯音频播放与目录播放模式（播完停止/顺序/随机/循环），后台切回前台画面更流畅；需搭配主程序 2.8.0-beta.1 及以上使用。",
+          "requires": {
+            "core": {
+              "max_exclusive": "3.0.0",
+              "min": "2.8.0"
+            }
+          },
+          "sha256": "540cab14b95d540dbd1f26af6b58718596c0df3bd57a9f4e70dfac5e64d0a977",
+          "size": 5874773,
+          "unpacked_size": 12773107,
+          "version": [
+            1,
+            0,
+            7
           ]
         }
       ]
